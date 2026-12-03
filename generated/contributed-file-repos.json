@@ -176,22 +176,32 @@
       "branches_scanned": [
         "main"
       ],
-      "my_commits_found": 26,
+      "my_commits_found": 29,
       "my_source_files": {
-        "R": 60
+        "R": 73
       },
-      "total_my_source_files": 60,
+      "total_my_source_files": 73,
       "my_source_file_paths": [
+        "real_data/block_subsampling/binary_clustering_block_subsampling_final.R",
+        "real_data/block_subsampling/binary_twostars_block_subsampling_final.R",
+        "real_data/block_subsampling/type2_clustering_block_subsampling_final.R",
+        "real_data/block_subsampling/type2_twostars_block_subsampling_final.R",
         "real_data/hypergraph_testing/real-data-twostar2-test-supp.R",
         "real_data/hypergraph_testing/real-data-twostar2-test.R",
         "real_data/hypergraph_testing/real-data-type2-clustering-test-supp.R",
         "real_data/hypergraph_testing/real-data-type2-clustering-test.R",
+        "real_data/individual_ci/hypergraph_testing/real-data-mean-hyperedge-intersection-test.R",
+        "real_data/individual_ci/hypergraph_testing/real-data-twostar2-test-complete.R",
         "real_data/individual_ci/hypergraph_testing/real-data-twostar2-test.R",
+        "real_data/individual_ci/hypergraph_testing/real-data-type2-clustering-test-complete.R",
         "real_data/individual_ci/hypergraph_testing/real-data-type2-clustering-test.R",
         "real_data/individual_ci/sparse_graphon_testing/real-data-sparse-graphon-clus-coeff.R",
         "real_data/individual_ci/sparse_graphon_testing/real-data-sparse-graphon-two-stars.R",
+        "real_data/period_analysis/hypergraph_testing/real-data-mean-hyperedge-intersection-test_5.R",
         "real_data/period_analysis/hypergraph_testing/real-data-twostar2-test_5.R",
+        "real_data/period_analysis/hypergraph_testing/real-data-twostar2-test_5_complete.R",
         "real_data/period_analysis/hypergraph_testing/real-data-type2-clustering-test_5.R",
+        "real_data/period_analysis/hypergraph_testing/real-data-type2-clustering-test_5_complete.R",
         "real_data/period_analysis/individual_ci/combined_plot.R",
         "real_data/period_analysis/individual_ci/combined_plot_v2.R",
         "real_data/period_analysis/individual_ci/real-data-binary-clustering-overlap-CI_5.R",
@@ -213,8 +223,10 @@
         "reproducibility/table_2.R",
         "reproducibility/table_3.R",
         "reproducibility/table_4.R",
+        "reproducibility/table_4_revised.R",
         "reproducibility/table_S1.R",
         "reproducibility/table_S2.R",
+        "reproducibility/table_S2_revised.R",
         "simulation/additional_simulation/type_2_two_stars_df_run.R",
         "simulation/additional_simulation/type_3_tri_df.R",
         "simulation/additional_simulation/type_3_tri_df_run.R",
@@ -229,6 +241,7 @@
         "simulation/sim-type3-clustering-coeff-supp.R",
         "simulation/sim-type3-triangle-run.R",
         "simulation/sim-type3-triangle-supp.R",
+        "support_functions/real-data-mean-hyperedge-intersection-test-supp.R",
         "support_functions/real-data-sparse-graphon-clus-coeff-supp.R",
         "support_functions/real-data-sparse-graphon-two-stars-supp.R",
         "support_functions/real-data-twostar2-test-supp.R",
@@ -355,7 +368,7 @@
     }
   ],
   "overall_file_counts": {
-    "R": 118,
+    "R": 131,
     "MATLAB": 98,
     "Python": 2
   }
