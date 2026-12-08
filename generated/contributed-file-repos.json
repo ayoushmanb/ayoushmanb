@@ -176,11 +176,11 @@
       "branches_scanned": [
         "main"
       ],
-      "my_commits_found": 29,
+      "my_commits_found": 30,
       "my_source_files": {
-        "R": 73
+        "R": 79
       },
-      "total_my_source_files": 73,
+      "total_my_source_files": 79,
       "my_source_file_paths": [
         "real_data/block_subsampling/binary_clustering_block_subsampling_final.R",
         "real_data/block_subsampling/binary_twostars_block_subsampling_final.R",
@@ -224,9 +224,15 @@
         "reproducibility/table_3.R",
         "reproducibility/table_4.R",
         "reproducibility/table_4_revised.R",
+        "reproducibility/table_4_revised_pairwise_indep.R",
+        "reproducibility/table_4_revised_pairwise_upper_bound.R",
         "reproducibility/table_S1.R",
         "reproducibility/table_S2.R",
         "reproducibility/table_S2_revised.R",
+        "reproducibility/table_S2_revised_pairwise_indep.R",
+        "reproducibility/table_S2_revised_pairwise_indep_between.R",
+        "reproducibility/table_S2_revised_pairwise_upper_bound.R",
+        "reproducibility/table_S2_revised_pairwise_upper_bound_between.R",
         "simulation/additional_simulation/type_2_two_stars_df_run.R",
         "simulation/additional_simulation/type_3_tri_df.R",
         "simulation/additional_simulation/type_3_tri_df_run.R",
@@ -368,7 +374,7 @@
     }
   ],
   "overall_file_counts": {
-    "R": 131,
+    "R": 137,
     "MATLAB": 98,
     "Python": 2
   }

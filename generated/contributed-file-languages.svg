@@ -35,29 +35,29 @@
         font-size="11"
         font-weight="400"
         fill="#656d76"
-    >231 source files across 5 public repositories · 1 owned by others</text>
+    >237 source files across 5 public repositories · 1 owned by others</text>
     
 
         <rect
             x="24.00"
             y="80"
-            width="253.49"
+            width="258.39"
             height="10"
             fill="#198CE7"
         />
         
         <rect
-            x="277.49"
+            x="282.39"
             y="80"
-            width="189.64"
+            width="184.84"
             height="10"
             fill="#e16737"
         />
         
         <rect
-            x="467.13"
+            x="467.23"
             y="80"
-            width="3.87"
+            width="3.77"
             height="10"
             fill="#3572A5"
         />
@@ -85,7 +85,7 @@
         font-size="12"
         font-weight="400"
         fill="#656d76"
-    >131 files</text>
+    >137 files</text>
     
     <text
         x="390"
@@ -94,7 +94,7 @@
         font-size="12"
         font-weight="400"
         fill="#656d76"
-    >56.7%</text>
+    >57.8%</text>
     
         <circle
             cx="29"
@@ -128,7 +128,7 @@
         font-size="12"
         font-weight="400"
         fill="#656d76"
-    >42.4%</text>
+    >41.4%</text>
     
         <circle
             cx="29"
@@ -162,5 +162,5 @@
         font-size="12"
         font-weight="400"
         fill="#656d76"
-    >0.9%</text>
+    >0.8%</text>
     </svg>
