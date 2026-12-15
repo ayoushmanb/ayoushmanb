@@ -176,11 +176,11 @@
       "branches_scanned": [
         "main"
       ],
-      "my_commits_found": 30,
+      "my_commits_found": 40,
       "my_source_files": {
-        "R": 79
+        "R": 82
       },
-      "total_my_source_files": 79,
+      "total_my_source_files": 82,
       "my_source_file_paths": [
         "real_data/block_subsampling/binary_clustering_block_subsampling_final.R",
         "real_data/block_subsampling/binary_twostars_block_subsampling_final.R",
@@ -216,6 +216,8 @@
         "real_data/sparse_graphon_testing/real-data-sparse-graphon-two-stars-supp.R",
         "real_data/sparse_graphon_testing/real-data-sparse-graphon-two-stars.R",
         "real_data/summary-stat-supp.R",
+        "reproducibility/additional_results/table_4_revised_pairwise_indep.R",
+        "reproducibility/additional_results/table_S2_revised_pairwise_indep.R",
         "reproducibility/figure_S1.R",
         "reproducibility/figure_S2.R",
         "reproducibility/figure_S3.R",
@@ -227,6 +229,7 @@
         "reproducibility/table_4_revised_pairwise_indep.R",
         "reproducibility/table_4_revised_pairwise_upper_bound.R",
         "reproducibility/table_S1.R",
+        "reproducibility/table_S1_new.R",
         "reproducibility/table_S2.R",
         "reproducibility/table_S2_revised.R",
         "reproducibility/table_S2_revised_pairwise_indep.R",
@@ -374,7 +377,7 @@
     }
   ],
   "overall_file_counts": {
-    "R": 137,
+    "R": 140,
     "MATLAB": 98,
     "Python": 2
   }
