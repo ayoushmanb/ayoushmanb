@@ -34,7 +34,7 @@ My [research](https://sites.google.com/view/ayoushmanb/research?authuser=0) focu
     alt="Languages across contributed repositories"
   />
   <img
-    src="./generated/contributed-file-languages.svg?v=49443526417"
+    src="./generated/contributed-file-languages.svg?v=50299890757"
     width="49%"
     alt="Languages across contributed files"
   />

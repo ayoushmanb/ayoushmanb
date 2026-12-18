@@ -8,35 +8,9 @@
     "ayoushmanb@wustl.edu"
   ],
   "definition": "Unique recognized source-file paths touched by commits authored by the user in public repositories. Historical Git author identities are included. Public repositories owned by the user and public repositories owned by others are included. Private repositories are excluded. Commits are searched across all current branches and deduplicated by SHA. File paths are deduplicated within each repository.",
-  "candidate_repository_count": 5,
-  "counted_repository_count": 5,
+  "candidate_repository_count": 4,
+  "counted_repository_count": 4,
   "repositories": [
-    {
-      "repository": "ayoushmanb/ayoushmanb",
-      "owner": "ayoushmanb",
-      "external": false,
-      "default_branch": "main",
-      "discovery_sources": [
-        "historical_commit_contribution",
-        "owned_public_repo"
-      ],
-      "contribution_years": [
-        2026
-      ],
-      "branches_scanned": [
-        "main"
-      ],
-      "my_commits_found": 27,
-      "my_source_files": {
-        "Python": 2
-      },
-      "total_my_source_files": 2,
-      "my_source_file_paths": [
-        "scripts/contributed_file_languages.py",
-        "scripts/contributed_languages.py"
-      ],
-      "status": "counted"
-    },
     {
       "repository": "ayoushmanb/BrainNetworks_WSBM_SC_KM",
       "owner": "ayoushmanb",
@@ -378,7 +352,6 @@
   ],
   "overall_file_counts": {
     "R": 140,
-    "MATLAB": 98,
-    "Python": 2
+    "MATLAB": 98
   }
 }
