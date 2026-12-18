@@ -3,10 +3,5 @@
   "openalex_id": "A5114103574",
   "works": 4,
   "citations": 5,
-  "h_index": 2,
-  "latest": {
-    "display_name": "ggkodom: Visualize Individual Longitudinal Trajectories",
-    "publication_year": 2026,
-    "type": "dataset"
-  }
+  "h_index": 2
 }

@@ -37,9 +37,9 @@
     
     <text
         x="62"
-        y="108"
+        y="132"
         font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
-        font-size="30"
+        font-size="36"
         font-weight="600"
         fill="#24292f"
         text-anchor="middle"
@@ -47,9 +47,9 @@
     
     <text
         x="62"
-        y="130"
+        y="158"
         font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
-        font-size="12"
+        font-size="13"
         font-weight="400"
         fill="#656d76"
         text-anchor="middle"
@@ -57,9 +57,9 @@
     
     <text
         x="170"
-        y="108"
+        y="132"
         font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
-        font-size="30"
+        font-size="36"
         font-weight="600"
         fill="#24292f"
         text-anchor="middle"
@@ -67,9 +67,9 @@
     
     <text
         x="170"
-        y="130"
+        y="158"
         font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
-        font-size="12"
+        font-size="13"
         font-weight="400"
         fill="#656d76"
         text-anchor="middle"
@@ -77,9 +77,9 @@
     
     <text
         x="278"
-        y="108"
+        y="132"
         font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
-        font-size="30"
+        font-size="36"
         font-weight="600"
         fill="#24292f"
         text-anchor="middle"
@@ -87,31 +87,11 @@
     
     <text
         x="278"
-        y="130"
+        y="158"
         font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
-        font-size="12"
+        font-size="13"
         font-weight="400"
         fill="#656d76"
         text-anchor="middle"
     >h-index</text>
-    <line x1="24" y1="150" x2="316" y2="150" stroke="#d0d7de" />
-    <text
-        x="24"
-        y="172"
-        font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
-        font-size="11"
-        font-weight="400"
-        fill="#656d76"
-        text-anchor="start"
-    >Latest software · 2026</text>
-    
-    <text
-        x="24"
-        y="189"
-        font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
-        font-size="12"
-        font-weight="600"
-        fill="#24292f"
-        text-anchor="start"
-    >ggkodom: Visualize Individual Longitudinal Tr…</text>
     </svg>
