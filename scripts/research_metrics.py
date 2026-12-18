@@ -1,4 +1,4 @@
-"""Draw a research metrics card (works, citations, h-index) from OpenAlex.
+"""Draw a research metrics card (papers, citations, h-index) from OpenAlex.
 
 The author is looked up by ORCID. If OpenAlex cannot be reached, the
 script exits with an error and leaves the existing card untouched.
@@ -29,6 +29,16 @@ OUT.mkdir(exist_ok=True)
 
 WIDTH = 340
 HEIGHT = 200
+
+# OpenAlex work types counted as papers (software, i.e. "dataset", is not)
+PAPER_TYPES = [
+    "article",
+    "preprint",
+    "review",
+    "letter",
+    "book-chapter",
+    "book",
+]
 
 FONT = "-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
 
@@ -65,7 +75,15 @@ author = openalex(f"/authors/orcid:{ORCID}")
 
 author_id = author["id"].rsplit("/", 1)[-1]
 
-works_count = author.get("works_count", 0)
+paper_count = openalex(
+    "/works",
+    {
+        "filter": f"author.id:{author_id},type:{'|'.join(PAPER_TYPES)}",
+        "per_page": 1,
+        "select": "id",
+    },
+)["meta"]["count"]
+
 cited_by_count = author.get("cited_by_count", 0)
 h_index = (author.get("summary_stats") or {}).get("h_index", 0)
 
@@ -116,7 +134,7 @@ parts = [
 ]
 
 columns = [
-    (62, works_count, "Works"),
+    (62, paper_count, "Papers"),
     (170, cited_by_count, "Citations"),
     (278, h_index, "h-index"),
 ]
@@ -134,7 +152,7 @@ parts.append("</svg>\n")
         {
             "orcid": ORCID,
             "openalex_id": author_id,
-            "works": works_count,
+            "papers": paper_count,
             "citations": cited_by_count,
             "h_index": h_index,
         },
@@ -144,5 +162,5 @@ parts.append("</svg>\n")
 )
 
 print(
-    f"Works: {works_count} · Citations: {cited_by_count} · h-index: {h_index}"
+    f"Papers: {paper_count} · Citations: {cited_by_count} · h-index: {h_index}"
 )

@@ -20,15 +20,25 @@ My [research](https://sites.google.com/view/ayoushmanb/research?authuser=0) focu
   />
   <a href="https://orcid.org/0009-0007-1750-4175">
     <img
-      src="./generated/research-metrics.svg?v=2"
+      src="./generated/research-metrics.svg?v=3"
       width="32%"
       alt="Research metrics from OpenAlex"
     />
   </a>
 </p>
 
-![](./generated/contributed-languages.svg?v=37774242056)
-![](./generated/contributed-file-languages.svg?v=49443526417)
+<p align="center">
+  <img
+    src="./generated/contributed-languages.svg?v=37774242056"
+    width="49%"
+    alt="Languages across contributed repositories"
+  />
+  <img
+    src="./generated/contributed-file-languages.svg?v=49443526417"
+    width="49%"
+    alt="Languages across contributed files"
+  />
+</p>
 
 ## Repository Overview 🗂️
 

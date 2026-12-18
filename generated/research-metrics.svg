@@ -43,7 +43,7 @@
         font-weight="600"
         fill="#24292f"
         text-anchor="middle"
-    >4</text>
+    >3</text>
     
     <text
         x="62"
@@ -53,7 +53,7 @@
         font-weight="400"
         fill="#656d76"
         text-anchor="middle"
-    >Works</text>
+    >Papers</text>
     
     <text
         x="170"

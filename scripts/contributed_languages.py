@@ -498,12 +498,15 @@ external_repos = sum(
 
 WIDTH = 495
 
-HEIGHT = (
-    155
+# Same height rule as the file-language card, so the two
+# cards line up when shown side by side
+HEIGHT = max(
+    210,
+    145
     + 30
     * len(
         top_languages
-    )
+    ),
 )
 
 
