@@ -1,4 +1,4 @@
-"""Draw a research metrics card (papers, citations, h-index) from OpenAlex.
+"""Draw a research metrics card (papers, software, citations, h-index) from OpenAlex.
 
 The author is looked up by ORCID. If OpenAlex cannot be reached, the
 script exits with an error and leaves the existing card untouched.
@@ -30,7 +30,7 @@ OUT.mkdir(exist_ok=True)
 WIDTH = 340
 HEIGHT = 200
 
-# OpenAlex work types counted as papers (software, i.e. "dataset", is not)
+# OpenAlex work types counted as papers
 PAPER_TYPES = [
     "article",
     "preprint",
@@ -38,6 +38,13 @@ PAPER_TYPES = [
     "letter",
     "book-chapter",
     "book",
+]
+
+# OpenAlex work types counted as software. CRAN packages such as
+# ggkodom arrive through DataCite and are typed "dataset".
+SOFTWARE_TYPES = [
+    "software",
+    "dataset",
 ]
 
 FONT = "-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
@@ -75,14 +82,20 @@ author = openalex(f"/authors/orcid:{ORCID}")
 
 author_id = author["id"].rsplit("/", 1)[-1]
 
-paper_count = openalex(
-    "/works",
-    {
-        "filter": f"author.id:{author_id},type:{'|'.join(PAPER_TYPES)}",
-        "per_page": 1,
-        "select": "id",
-    },
-)["meta"]["count"]
+def count_works(types):
+
+    return openalex(
+        "/works",
+        {
+            "filter": f"author.id:{author_id},type:{'|'.join(types)}",
+            "per_page": 1,
+            "select": "id",
+        },
+    )["meta"]["count"]
+
+
+paper_count = count_works(PAPER_TYPES)
+software_count = count_works(SOFTWARE_TYPES)
 
 cited_by_count = author.get("cited_by_count", 0)
 h_index = (author.get("summary_stats") or {}).get("h_index", 0)
@@ -134,14 +147,19 @@ parts = [
 ]
 
 columns = [
-    (62, paper_count, "Papers"),
-    (170, cited_by_count, "Citations"),
-    (278, h_index, "h-index"),
+    (paper_count, "Papers"),
+    (software_count, "Software"),
+    (cited_by_count, "Citations"),
+    (h_index, "h-index"),
 ]
 
-for x, value, label in columns:
-    parts.append(txt(x, 132, value, 36, 600, "#24292f", "middle"))
-    parts.append(txt(x, 158, label, 13, 400, "#656d76", "middle"))
+# Spread the columns evenly between the 24px side margins
+column_width = (WIDTH - 48) / len(columns)
+
+for index, (value, label) in enumerate(columns):
+    x = round(24 + column_width * (index + 0.5), 1)
+    parts.append(txt(x, 130, value, 32, 600, "#24292f", "middle"))
+    parts.append(txt(x, 156, label, 13, 400, "#656d76", "middle"))
 
 parts.append("</svg>\n")
 
@@ -153,6 +171,7 @@ parts.append("</svg>\n")
             "orcid": ORCID,
             "openalex_id": author_id,
             "papers": paper_count,
+            "software": software_count,
             "citations": cited_by_count,
             "h_index": h_index,
         },
@@ -162,5 +181,5 @@ parts.append("</svg>\n")
 )
 
 print(
-    f"Papers: {paper_count} · Citations: {cited_by_count} · h-index: {h_index}"
+    f"Papers: {paper_count} · Software: {software_count} · Citations: {cited_by_count} · h-index: {h_index}"
 )

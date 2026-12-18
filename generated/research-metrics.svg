@@ -36,18 +36,18 @@
     >OpenAlex · ORCID 0009-0007-1750-4175</text>
     
     <text
-        x="62"
-        y="132"
+        x="60.5"
+        y="130"
         font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
-        font-size="36"
+        font-size="32"
         font-weight="600"
         fill="#24292f"
         text-anchor="middle"
     >3</text>
     
     <text
-        x="62"
-        y="158"
+        x="60.5"
+        y="156"
         font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
         font-size="13"
         font-weight="400"
@@ -56,18 +56,38 @@
     >Papers</text>
     
     <text
-        x="170"
-        y="132"
+        x="133.5"
+        y="130"
         font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
-        font-size="36"
+        font-size="32"
+        font-weight="600"
+        fill="#24292f"
+        text-anchor="middle"
+    >1</text>
+    
+    <text
+        x="133.5"
+        y="156"
+        font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
+        font-size="13"
+        font-weight="400"
+        fill="#656d76"
+        text-anchor="middle"
+    >Software</text>
+    
+    <text
+        x="206.5"
+        y="130"
+        font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
+        font-size="32"
         font-weight="600"
         fill="#24292f"
         text-anchor="middle"
     >5</text>
     
     <text
-        x="170"
-        y="158"
+        x="206.5"
+        y="156"
         font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
         font-size="13"
         font-weight="400"
@@ -76,18 +96,18 @@
     >Citations</text>
     
     <text
-        x="278"
-        y="132"
+        x="279.5"
+        y="130"
         font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
-        font-size="36"
+        font-size="32"
         font-weight="600"
         fill="#24292f"
         text-anchor="middle"
     >2</text>
     
     <text
-        x="278"
-        y="158"
+        x="279.5"
+        y="156"
         font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
         font-size="13"
         font-weight="400"
