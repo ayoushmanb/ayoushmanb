@@ -500,10 +500,12 @@ WIDTH = 495
 
 # Same height rule as the file-language card, so the two
 # cards line up when shown side by side
+ROW_HEIGHT = 34
+
 HEIGHT = max(
     210,
-    145
-    + 30
+    128
+    + ROW_HEIGHT
     * len(
         top_languages
     ),
@@ -565,7 +567,7 @@ svg = f"""
     24,
     35,
     "Languages across contributed repositories",
-    20,
+    22,
     600,
     "#0969da",
 )}
@@ -577,7 +579,7 @@ svg = f"""
         f"{total_repos} public repositories "
         f"· {external_repos} owned by others"
     ),
-    12,
+    14,
 )}
 """
 
@@ -587,7 +589,7 @@ svg = f"""
 # ============================================================
 
 BAR_X = 24
-BAR_Y = 80
+BAR_Y = 84
 BAR_WIDTH = 447
 BAR_HEIGHT = 10
 
@@ -634,7 +636,7 @@ if total_repos > 0:
 # Language list
 # ============================================================
 
-y = 125
+y = 132
 
 
 if total_repos == 0:
@@ -665,18 +667,18 @@ else:
 
         svg += f"""
         <circle
-            cx="29"
-            cy="{y - 4}"
-            r="5"
+            cx="30"
+            cy="{y - 5}"
+            r="6"
             fill="{color}"
         />
         """
 
         svg += txt(
-            44,
+            46,
             y,
             language,
-            13,
+            16,
             600,
             "#24292f",
         )
@@ -689,17 +691,17 @@ else:
                 f"repo"
                 f"{'' if count == 1 else 's'}"
             ),
-            12,
+            15,
         )
 
         svg += txt(
             390,
             y,
             f"{percent:.1f}%",
-            12,
+            15,
         )
 
-        y += 30
+        y += ROW_HEIGHT
 
 
 svg += "</svg>"

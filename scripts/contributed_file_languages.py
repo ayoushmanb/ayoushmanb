@@ -1459,11 +1459,11 @@ ranked = (
 
 
 WIDTH = 495
-ROW_HEIGHT = 30
+ROW_HEIGHT = 34
 
 HEIGHT = max(
     210,
-    145
+    128
     + ROW_HEIGHT
     * len(ranked),
 )
@@ -1524,7 +1524,7 @@ svg = f"""
     24,
     35,
     "Languages across my contributed files",
-    20,
+    22,
     600,
     "#0969da",
 )}
@@ -1537,7 +1537,7 @@ svg = f"""
         f"across {repo_count} public repositories "
         f"· {external_repo_count} owned by others"
     ),
-    11,
+    14,
 )}
 """
 
@@ -1549,7 +1549,7 @@ svg = f"""
 if total_files > 0:
 
     BAR_X = 24
-    BAR_Y = 80
+    BAR_Y = 84
     BAR_WIDTH = 447
     BAR_HEIGHT = 10
 
@@ -1593,7 +1593,7 @@ if total_files > 0:
 # Language rows
 # ============================================================
 
-y = 125
+y = 132
 
 
 if total_files == 0:
@@ -1624,18 +1624,18 @@ else:
 
         svg += f"""
         <circle
-            cx="29"
-            cy="{y - 4}"
-            r="5"
+            cx="30"
+            cy="{y - 5}"
+            r="6"
             fill="{color}"
         />
         """
 
         svg += txt(
-            44,
+            46,
             y,
             language,
-            13,
+            16,
             600,
             "#24292f",
         )
@@ -1648,14 +1648,14 @@ else:
                 f"file"
                 f"{'' if count == 1 else 's'}"
             ),
-            12,
+            15,
         )
 
         svg += txt(
             390,
             y,
             f"{percent:.1f}%",
-            12,
+            15,
         )
 
         y += ROW_HEIGHT
