@@ -20,7 +20,7 @@ My [research](https://sites.google.com/view/ayoushmanb/research?authuser=0) focu
   />
   <a href="https://orcid.org/0009-0007-1750-4175">
     <img
-      src="./generated/research-metrics.svg?v=1"
+      src="./generated/research-metrics.svg?v=2"
       width="32%"
       alt="Research metrics from OpenAlex"
     />
