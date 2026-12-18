@@ -18,10 +18,13 @@ My [research](https://sites.google.com/view/ayoushmanb/research?authuser=0) focu
     src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ayoushmanb&theme=github"
     width="65%"
   />
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ayoushmanb&theme=github"
-    width="32%"
-  />
+  <a href="https://orcid.org/0009-0007-1750-4175">
+    <img
+      src="./generated/research-metrics.svg?v=1"
+      width="32%"
+      alt="Research metrics from OpenAlex"
+    />
+  </a>
 </p>
 
 ![](./generated/contributed-languages.svg?v=37774242056)
@@ -33,4 +36,4 @@ My [research](https://sites.google.com/view/ayoushmanb/research?authuser=0) focu
 | ---- | ----- | - | -- |
 |[hypergraph_subgraph](https://github.com/ayoushmanb/hypergraph_subgraph)| Inference on subgraph frequency of a hypergraph| ![Top language](https://img.shields.io/github/languages/top/ayoushmanb/hypergraph_subgraph)| ![GitHub stars](https://img.shields.io/github/stars/ayoushmanb/hypergraph_subgraph) ![GitHub forks](https://img.shields.io/github/forks/ayoushmanb/hypergraph_subgraph) ![GitHub last commit](https://img.shields.io/github/last-commit/ayoushmanb/hypergraph_subgraph)|
 |[BrainNetworks_WSBM_SC_KM](https://github.com/ayoushmanb/BrainNetworks_WSBM_SC_KM)| Brain community detection | ![Top language](https://img.shields.io/github/languages/top/ayoushmanb/BrainNetworks_WSBM_SC_KM)| ![GitHub stars](https://img.shields.io/github/stars/ayoushmanb/BrainNetworks_WSBM_SC_KM) ![GitHub forks](https://img.shields.io/github/forks/ayoushmanb/BrainNetworks_WSBM_SC_KM) ![GitHub last commit](https://img.shields.io/github/last-commit/ayoushmanb/BrainNetworks_WSBM_SC_KM)|
-|[ggkodom](https://github.com/subroy13/ggkodom)| Visualizing individual-level longitudinal trajectories | ![Top language](https://img.shields.io/github/languages/top/subroy13/ggkodom)| [![CRAN R - Downloads](https://cranlogs.r-pkg.org/badges/ggkodom)](https://cran.r-project.org/package=ggkodom) ![GitHub stars](https://img.shields.io/github/stars/subroy13/ggkodom) ![GitHub forks](https://img.shields.io/github/forks/subroy13/ggkodom) ![GitHub last commit](https://img.shields.io/github/last-commit/subroy13/ggkodom)|
+|[ggkodom](https://github.com/subroy13/ggkodom)| Visualizing individual-level longitudinal trajectories | ![Top language](https://img.shields.io/github/languages/top/subroy13/ggkodom)| [![CRAN R - Downloads](https://cranlogs.r-pkg.org/badges/ggkodom)](https://cran.r-project.org/package=ggkodom) [![CRAN total downloads](https://cranlogs.r-pkg.org/badges/grand-total/ggkodom)](https://cran.r-project.org/package=ggkodom) ![GitHub stars](https://img.shields.io/github/stars/subroy13/ggkodom) ![GitHub forks](https://img.shields.io/github/forks/subroy13/ggkodom) ![GitHub last commit](https://img.shields.io/github/last-commit/subroy13/ggkodom)|

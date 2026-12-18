@@ -1,0 +1,117 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="340"
+    height="200"
+    viewBox="0 0 340 200"
+>
+
+<rect
+    x="0.5"
+    y="0.5"
+    width="339"
+    height="199"
+    rx="6"
+    fill="#ffffff"
+    stroke="#d0d7de"
+/>
+
+    <text
+        x="24"
+        y="36"
+        font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
+        font-size="20"
+        font-weight="600"
+        fill="#0969da"
+        text-anchor="start"
+    >Research</text>
+    
+    <text
+        x="24"
+        y="58"
+        font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
+        font-size="11"
+        font-weight="400"
+        fill="#656d76"
+        text-anchor="start"
+    >OpenAlex · ORCID 0009-0007-1750-4175</text>
+    
+    <text
+        x="62"
+        y="108"
+        font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
+        font-size="30"
+        font-weight="600"
+        fill="#24292f"
+        text-anchor="middle"
+    >4</text>
+    
+    <text
+        x="62"
+        y="130"
+        font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
+        font-size="12"
+        font-weight="400"
+        fill="#656d76"
+        text-anchor="middle"
+    >Works</text>
+    
+    <text
+        x="170"
+        y="108"
+        font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
+        font-size="30"
+        font-weight="600"
+        fill="#24292f"
+        text-anchor="middle"
+    >5</text>
+    
+    <text
+        x="170"
+        y="130"
+        font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
+        font-size="12"
+        font-weight="400"
+        fill="#656d76"
+        text-anchor="middle"
+    >Citations</text>
+    
+    <text
+        x="278"
+        y="108"
+        font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
+        font-size="30"
+        font-weight="600"
+        fill="#24292f"
+        text-anchor="middle"
+    >2</text>
+    
+    <text
+        x="278"
+        y="130"
+        font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
+        font-size="12"
+        font-weight="400"
+        fill="#656d76"
+        text-anchor="middle"
+    >h-index</text>
+    <line x1="24" y1="150" x2="316" y2="150" stroke="#d0d7de" />
+    <text
+        x="24"
+        y="172"
+        font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
+        font-size="11"
+        font-weight="400"
+        fill="#656d76"
+        text-anchor="start"
+    >Latest software · 2026</text>
+    
+    <text
+        x="24"
+        y="189"
+        font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
+        font-size="12"
+        font-weight="600"
+        fill="#24292f"
+        text-anchor="start"
+    >ggkodom: Visualize Individual Longitudinal Tr…</text>
+    </svg>
