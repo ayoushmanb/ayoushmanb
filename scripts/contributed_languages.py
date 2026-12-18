@@ -13,6 +13,7 @@ from pathlib import Path
 USERNAME = os.getenv("GITHUB_USERNAME", "ayoushmanb")
 TOKEN = os.environ["GITHUB_TOKEN"]
 API = "https://api.github.com/graphql"
+PROFILE_REPO = f"{USERNAME}/{USERNAME}".lower()
 
 OUT = Path("generated")
 OUT.mkdir(exist_ok=True)
@@ -195,6 +196,11 @@ def add_repo(
     name = repo[
         "nameWithOwner"
     ]
+
+    # Exclude this profile repository: its README automation
+    # is not research code and would skew the language mix
+    if name.lower() == PROFILE_REPO:
+        return
 
     if name not in repos:
 

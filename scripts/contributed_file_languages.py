@@ -18,6 +18,7 @@ TOKEN = os.environ["GITHUB_TOKEN"]
 
 GRAPHQL_API = "https://api.github.com/graphql"
 REST_API = "https://api.github.com"
+PROFILE_REPO = f"{USERNAME}/{USERNAME}".lower()
 
 OUT = Path("generated")
 OUT.mkdir(exist_ok=True)
@@ -315,6 +316,11 @@ def add_candidate_repo(
     if not branch:
         return
 
+    # Exclude this profile repository: its README automation
+    # is not research code and would skew the language mix
+    if name.lower() == PROFILE_REPO:
+        return
+
     if name not in repos:
 
         repos[name] = {
@@ -343,7 +349,8 @@ def add_candidate_repo(
 # ============================================================
 # 1. All PUBLIC repositories owned by me
 #
-# ayoushmanb/ayoushmanb is intentionally included.
+# The profile repository (ayoushmanb/ayoushmanb) is
+# skipped in add_candidate_repo.
 # ============================================================
 
 def discover_owned_public_repositories():
