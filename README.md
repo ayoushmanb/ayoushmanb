@@ -29,7 +29,7 @@ My [research](https://sites.google.com/view/ayoushmanb/research?authuser=0) focu
 
 <p align="center">
   <img
-    src="./generated/contributed-languages.svg?v=37774242056"
+    src="./generated/contributed-languages.svg?v=50299056081"
     width="49%"
     alt="Languages across contributed repositories"
   />
