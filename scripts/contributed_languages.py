@@ -5,6 +5,8 @@ import urllib.request
 from collections import Counter
 from pathlib import Path
 
+from card_style import color_for, stacked_bar
+
 
 # ============================================================
 # Configuration
@@ -591,45 +593,19 @@ svg = f"""
 BAR_X = 24
 BAR_Y = 84
 BAR_WIDTH = 447
-BAR_HEIGHT = 10
-
-position = BAR_X
+BAR_HEIGHT = 12
 
 
 if total_repos > 0:
 
-    for language, count in top_languages:
-
-        fraction = (
-            count
-            / total_repos
-        )
-
-        segment_width = (
-            fraction
-            * BAR_WIDTH
-        )
-
-        color = (
-            language_colors.get(
-                language,
-                "#8c959f",
-            )
-        )
-
-        svg += f"""
-        <rect
-            x="{position:.2f}"
-            y="{BAR_Y}"
-            width="{segment_width:.2f}"
-            height="{BAR_HEIGHT}"
-            fill="{color}"
-        />
-        """
-
-        position += (
-            segment_width
-        )
+    svg += stacked_bar(
+        top_languages,
+        total_repos,
+        BAR_X,
+        BAR_Y,
+        BAR_WIDTH,
+        BAR_HEIGHT,
+    )
 
 
 # ============================================================
@@ -653,10 +629,7 @@ else:
     for language, count in top_languages:
 
         color = (
-            language_colors.get(
-                language,
-                "#8c959f",
-            )
+            color_for(language)
         )
 
         percent = (
